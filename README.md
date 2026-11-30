@@ -47,7 +47,7 @@ The full source of my AI thesis supervisor: the academic checks, the scoring and
 <br /><br />
 <sub>Next.js 16 · TypeScript · Supabase · OpenAI · pdf.js</sub>
 <br />
-<a href="https://github.com/ahmadtahir1399/scriptor">Code</a> · <a href="https://scriptor-papercheak.vercel.app/">Live</a>
+<a href="https://github.com/ahmadtahir1399/scriptor">Code</a> · <a href="https://scriptor.site/">Live</a>
 </td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@ An AI thesis supervisor. It reads a student's PDF, runs academic checks across i
 <br /><br />
 <sub>Next.js 16 · TypeScript · Supabase · OpenAI · pdf.js</sub>
 <br />
-<a href="https://scriptor-papercheak.vercel.app/">Live</a> · <a href="https://ahmadtahir.dev/work/scriptor">Case study</a> · <a href="https://github.com/ahmadtahir1399/scriptor">Code</a>
+<a href="https://scriptor.site/">Live</a> · <a href="https://ahmadtahir.dev/work/scriptor">Case study</a> · <a href="https://github.com/ahmadtahir1399/scriptor">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/droneconnect"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fdroneconnect%2Fdroneconnect-drone-services-marketplace-homepage.jpg&w=828&q=75" alt="DroneConnect homepage" /></a>
