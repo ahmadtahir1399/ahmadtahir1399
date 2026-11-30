@@ -1,7 +1,7 @@
-<a href="https://ahmadverse.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Ahmad Tahir — Full-stack AI engineer, available for freelance worldwide" /></a>
+<a href="https://ahmadtahir.dev/"><img src="assets/hero.svg" width="100%" alt="Ahmad Tahir — Full-stack AI engineer, available for freelance worldwide" /></a>
 
 <p align="center">
-  <a href="https://ahmadverse.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a85ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ahmadtahir.dev/"><img src="https://img.shields.io/badge/Portfolio-0a85ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ahmad-ai-fullstack-engineer/"><img src="https://img.shields.io/badge/LinkedIn-0c63e7?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <a href="https://twitter.com/ahmadtahir1399"><img src="https://img.shields.io/badge/X-1c1d20?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/xyz_ahmadd/"><img src="https://img.shields.io/badge/Instagram-1c1d20?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -57,7 +57,7 @@ The code behind my portfolio: GSAP and Motion animation, case study pages and a 
 <br /><br />
 <sub>Next.js · TypeScript · Tailwind · GSAP · Motion</sub>
 <br />
-<a href="https://github.com/ahmadtahir1399/ahmadverse-portfolio">Code</a> · <a href="https://ahmadverse.vercel.app/">Live</a>
+<a href="https://github.com/ahmadtahir1399/ahmadverse-portfolio">Code</a> · <a href="https://ahmadtahir.dev/">Live</a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ahmadtahir1399/ecommerce">E-commerce storefront</a></h3>
@@ -75,62 +75,62 @@ A product page and cart: gallery, size and color options, reviews with validatio
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/scriptor"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Fscriptor%2Fscriptor-ai-thesis-supervisor-homepage.jpg&w=828&q=75" alt="Scriptor homepage" /></a>
+<a href="https://ahmadtahir.dev/work/scriptor"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fscriptor%2Fscriptor-ai-thesis-supervisor-homepage.jpg&w=828&q=75" alt="Scriptor homepage" /></a>
 <h3>Scriptor</h3>
 An AI thesis supervisor. It reads a student's PDF, runs academic checks across it, scores the result and highlights every issue on the exact words it came from. I built it end to end, from the Postgres schema to the PDF viewer.
 <br /><br />
 <sub>Next.js 16 · TypeScript · Supabase · OpenAI · pdf.js</sub>
 <br />
-<a href="https://scriptor-papercheak.vercel.app/">Live</a> · <a href="https://ahmadverse.vercel.app/work/scriptor">Case study</a> · <a href="https://github.com/ahmadtahir1399/scriptor">Code</a>
+<a href="https://scriptor-papercheak.vercel.app/">Live</a> · <a href="https://ahmadtahir.dev/work/scriptor">Case study</a> · <a href="https://github.com/ahmadtahir1399/scriptor">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/droneconnect"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Fdroneconnect%2Fdroneconnect-drone-services-marketplace-homepage.jpg&w=828&q=75" alt="DroneConnect homepage" /></a>
+<a href="https://ahmadtahir.dev/work/droneconnect"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fdroneconnect%2Fdroneconnect-drone-services-marketplace-homepage.jpg&w=828&q=75" alt="DroneConnect homepage" /></a>
 <h3>DroneConnect</h3>
 A two-sided marketplace connecting clients in Ireland with certified drone pilots. Clients post jobs, pilots pay to unlock and apply, and admins vet everyone. Stripe payments, email and WhatsApp alerts.
 <br /><br />
 <sub>Next.js 16 · TypeScript · Supabase · Stripe · Tailwind</sub>
 <br />
-<a href="https://droneconnect.co/">Live</a> · <a href="https://ahmadverse.vercel.app/work/droneconnect">Case study</a>
+<a href="https://droneconnect.co/">Live</a> · <a href="https://ahmadtahir.dev/work/droneconnect">Case study</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/quanticx"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Fquanticx%2Fquanticx-ai-trading-chatbot-homepage.jpg&w=828&q=75" alt="QuanticX homepage" /></a>
+<a href="https://ahmadtahir.dev/work/quanticx"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fquanticx%2Fquanticx-ai-trading-chatbot-homepage.jpg&w=828&q=75" alt="QuanticX homepage" /></a>
 <h3>QuanticX</h3>
 A trading chatbot that analyzes coins and answers questions in plain language, using live market data. Next.js frontend, FastAPI backend and an OpenAI model, hosted on Vercel and AWS.
 <br /><br />
 <sub>Next.js · TypeScript · FastAPI · Python · OpenAI · AWS EC2</sub>
 <br />
-<a href="https://www.quanticx.ai/">Live</a> · <a href="https://ahmadverse.vercel.app/work/quanticx">Case study</a>
+<a href="https://www.quanticx.ai/">Live</a> · <a href="https://ahmadtahir.dev/work/quanticx">Case study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/instant-response"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Finstant-response%2Finstant-response-ai-english-speaking-app-homepage.jpg&w=828&q=75" alt="Instant Response homepage" /></a>
+<a href="https://ahmadtahir.dev/work/instant-response"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Finstant-response%2Finstant-response-ai-english-speaking-app-homepage.jpg&w=828&q=75" alt="Instant Response homepage" /></a>
 <h3>Instant Response</h3>
 Real-time spoken-English coaching. You talk, Groq Whisper transcribes it instantly, and LLMs score your pronunciation, fluency and pacing while the words are still fresh.
 <br /><br />
 <sub>Next.js · TypeScript · Groq Whisper · Groq LLM · PostgreSQL · WebSocket</sub>
 <br />
-<a href="https://instant-response-app.com/">Live</a> · <a href="https://ahmadverse.vercel.app/work/instant-response">Case study</a>
+<a href="https://instant-response-app.com/">Live</a> · <a href="https://ahmadtahir.dev/work/instant-response">Case study</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/flex-fit"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Fflex-fit%2Fflex-fit-gym-website-homepage.jpg&w=828&q=75" alt="Flex Fit homepage" /></a>
+<a href="https://ahmadtahir.dev/work/flex-fit"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fflex-fit%2Fflex-fit-gym-website-homepage.jpg&w=828&q=75" alt="Flex Fit homepage" /></a>
 <h3>Flex Fit</h3>
 The first website for a Lahore gym with 500+ members: trainers, classes, branches and memberships, plus a supplements store backed by Supabase.
 <br /><br />
 <sub>Next.js · TypeScript · Tailwind · Supabase</sub>
 <br />
-<a href="https://flexfit-pk.vercel.app/">Live</a> · <a href="https://ahmadverse.vercel.app/work/flex-fit">Case study</a>
+<a href="https://flexfit-pk.vercel.app/">Live</a> · <a href="https://ahmadtahir.dev/work/flex-fit">Case study</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ahmadverse.vercel.app/work/lunarisflow"><img src="https://ahmadverse.vercel.app/_next/image?url=%2Fprojects%2Flunarisflow%2Flunarisflow-landing-page-rebuild-homepage.jpg&w=828&q=75" alt="Lunarisflow homepage" /></a>
+<a href="https://ahmadtahir.dev/work/lunarisflow"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Flunarisflow%2Flunarisflow-landing-page-rebuild-homepage.jpg&w=828&q=75" alt="Lunarisflow homepage" /></a>
 <h3>Lunarisflow</h3>
 A full rebuild of a slow, dated SaaS landing page as a fast, responsive Next.js site with a consistent design system.
 <br /><br />
 <sub>Next.js · React · TypeScript · Tailwind · Vercel</sub>
 <br />
-<a href="https://lunarisflow.com/">Live</a> · <a href="https://ahmadverse.vercel.app/work/lunarisflow">Case study</a>
+<a href="https://lunarisflow.com/">Live</a> · <a href="https://ahmadtahir.dev/work/lunarisflow">Case study</a>
 </td>
 </tr>
 <tr>
@@ -166,4 +166,4 @@ Things I built while learning, before the client work:
   </picture>
 </p>
 
-<a href="https://ahmadverse.vercel.app/contact"><img src="assets/footer.svg" width="100%" alt="Let's work together — get in touch" /></a>
+<a href="https://ahmadtahir.dev/contact"><img src="assets/footer.svg" width="100%" alt="Let's work together — get in touch" /></a>
