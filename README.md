@@ -75,6 +75,15 @@ A product page and cart: gallery, size and color options, reviews with validatio
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://ahmadtahir.dev/work/orrery"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Forrery%2Forrery-ai-project-tracker-homepage.jpg&w=828&q=75" alt="Orrery homepage" /></a>
+<h3>Orrery</h3>
+An issue tracker where people and AI agents work the same backlog. Boards, sprints, docs and chat sit in one keyboard-first workspace, and a built-in MCP server lets an agent read and change that backlog through the API a person uses. Every agent write waits for a human to approve it.
+<br /><br />
+<sub>Next.js · TypeScript · PostgreSQL · Drizzle · Redis · MCP</sub>
+<br />
+<a href="https://orrery.click/">Live</a> · <a href="https://ahmadtahir.dev/work/orrery">Case study</a> · <a href="https://github.com/ahmadtahir1399/orrery">Code</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/scriptor"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fscriptor%2Fscriptor-ai-thesis-supervisor-homepage.jpg&w=828&q=75" alt="Scriptor homepage" /></a>
 <h3>Scriptor</h3>
 An AI thesis supervisor. It reads a student's PDF, runs academic checks across it, scores the result and highlights every issue on the exact words it came from. I built it end to end, from the Postgres schema to the PDF viewer.
@@ -83,6 +92,8 @@ An AI thesis supervisor. It reads a student's PDF, runs academic checks across i
 <br />
 <a href="https://scriptor.site/">Live</a> · <a href="https://ahmadtahir.dev/work/scriptor">Case study</a> · <a href="https://github.com/ahmadtahir1399/scriptor">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/droneconnect"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fdroneconnect%2Fdroneconnect-drone-services-marketplace-homepage.jpg&w=828&q=75" alt="DroneConnect homepage" /></a>
 <h3>DroneConnect</h3>
@@ -92,8 +103,6 @@ A two-sided marketplace connecting clients in Ireland with certified drone pilot
 <br />
 <a href="https://droneconnect.co/">Live</a> · <a href="https://ahmadtahir.dev/work/droneconnect">Case study</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/quanticx"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fquanticx%2Fquanticx-ai-trading-chatbot-homepage.jpg&w=828&q=75" alt="QuanticX homepage" /></a>
 <h3>QuanticX</h3>
@@ -103,6 +112,8 @@ A trading chatbot that analyzes coins and answers questions in plain language, u
 <br />
 <a href="https://www.quanticx.ai/">Live</a> · <a href="https://ahmadtahir.dev/work/quanticx">Case study</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/instant-response"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Finstant-response%2Finstant-response-ai-english-speaking-app-homepage.jpg&w=828&q=75" alt="Instant Response homepage" /></a>
 <h3>Instant Response</h3>
@@ -112,8 +123,6 @@ Real-time spoken-English coaching. You talk, Groq Whisper transcribes it instant
 <br />
 <a href="https://instant-response-app.com/">Live</a> · <a href="https://ahmadtahir.dev/work/instant-response">Case study</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/flex-fit"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Fflex-fit%2Fflex-fit-gym-website-homepage.jpg&w=828&q=75" alt="Flex Fit homepage" /></a>
 <h3>Flex Fit</h3>
@@ -123,6 +132,8 @@ The first website for a Lahore gym with 500+ members: trainers, classes, branche
 <br />
 <a href="https://flexfit-pk.vercel.app/">Live</a> · <a href="https://ahmadtahir.dev/work/flex-fit">Case study</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ahmadtahir.dev/work/lunarisflow"><img src="https://ahmadtahir.dev/_next/image?url=%2Fprojects%2Flunarisflow%2Flunarisflow-landing-page-rebuild-homepage.jpg&w=828&q=75" alt="Lunarisflow homepage" /></a>
 <h3>Lunarisflow</h3>
@@ -132,8 +143,6 @@ A full rebuild of a slow, dated SaaS landing page as a fast, responsive Next.js 
 <br />
 <a href="https://lunarisflow.com/">Live</a> · <a href="https://ahmadtahir.dev/work/lunarisflow">Case study</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>Older projects on GitHub</h3>
 Things I built while learning, before the client work:
